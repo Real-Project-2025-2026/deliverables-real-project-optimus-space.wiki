@@ -1,5 +1,3 @@
-# Optimus Space – Project Overview
-
 ## Introduction
 
 **Optimus Space** is a startup project developed within the course  
