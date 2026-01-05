@@ -53,12 +53,15 @@ please refer to the **README of the GitHub repository**:
 
 This wiki documents our complete startup journey and contains:
 
-- Idea & Problem Definition  
-- Status Quo Analysis & Validation  
-- Market Size & Revenue Potential  
-- Business Model  
-- Financial Planning (P&L)  
-- Marketing Strategy  
-- Competitor Analysis  
-- Conclusion & Learnings  
-- Appendix (Interviews & Research)
+- [01 Optimus Space – Project Overview](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/01-Optimus-Space-%E2%80%93-Project-Overview)
+- [02 Idea - (Alle)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/02-Idea-%E2%80%90-(Alle))
+- [03 Problem - (Jara)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/03-Problem-%E2%80%90-(Jara))
+- [04 Status-Quo-Analysis - (Valeria)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/04-Status-Quo-Analysis-%E2%80%90-(Valeria))
+- [05 Market Size - (Jara)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/05-Market-Size-%E2%80%90-(Jara))
+- [06 Business Model - (Antonio)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/06-Business-Model-%E2%80%90-(Antonio))
+- [07 P&L - (Antonio)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/07-P&L-%E2%80%90-(Antonio))
+- [08 Marketing Strategy - (Antonio)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/08-Marketing-Strategy-%E2%80%90-(Antonio))
+- [09 Competitor Analysis - (Valeria)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/09-Competitor-Analysis-%E2%80%90-(Valeria))
+- [09 IT & Software Development - (Luca)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/09-IT-&-Software-Development-%E2%80%90-(Luca))
+- [10 Attachment - (Valeria)](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/wiki/10-Attachment-%E2%80%90-(Valeria))
+
