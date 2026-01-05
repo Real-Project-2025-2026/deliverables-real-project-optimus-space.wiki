@@ -1,4 +1,4 @@
-## How the Idea Came About
+## 1. How the Idea Came About
 
 We are a group of four students from different faculties at **Munich University of Applied Sciences**, and we all participated in the module  
 **“Entrepreneurship – Real Project Digitalisation”**.
@@ -7,7 +7,7 @@ The module is designed around **collaborative project work**, where student team
 
 ---
 
-## Initial Problem Exploration
+## 2. Initial Problem Exploration
 
 After forming our group, we began discussing fundamental challenges faced by cities such as Munich. During this phase, we explored a wide range of potential issues, including:
 
@@ -21,7 +21,7 @@ As a result, we started researching **vacant properties in Munich**. Following o
 
 ---
 
-## Refining the Focus
+## 3. Refining the Focus
 
 During our further analysis, we discovered that **one German city does not fall under this legal restriction**. This insight led us to shift our research focus to **Halle (Saale)**.
 
@@ -31,7 +31,7 @@ We ultimately chose to concentrate on **commercial spaces rather than private pr
 
 ---
 
-## Project Development
+## 4. Project Development
 
 Over the following two months, we worked collaboratively on a project addressing the problem of **vacant commercial spaces** that could be rented on short notice.
 
