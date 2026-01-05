@@ -14,7 +14,7 @@ The goal was to build a **fully functional prototype** that demonstrates the com
 
 ## 2. Use of AI Tools in Development
 
-During the development process, **AI-based tools** were actively used to support and accelerate the implementation.
+During the development process, **AI-based tools** were actively used to support and accelerate the implementation. Without the support of AI-based tools, developing a high-quality and fully functional application within the limited project timeframe would not have been feasible.
 
 These tools were applied, among other things, for:
 - code generation and refactoring
@@ -53,8 +53,6 @@ The live version allows users to explore the core functionality of the platform,
 - searching and filtering commercial spaces
 - map-based discovery
 - booking and management flows
-
-The application also supports a **demo mode**, enabling full interaction without a productive backend.
 
 ---
 
