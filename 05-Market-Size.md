@@ -1,4 +1,4 @@
-# 3. Market Size
+## 1. Market Size
 
 The market potential for the short-term rental of commercial spaces in Germany is substantial yet currently underutilised. A significant proportion of commercial properties remain vacant, while demand for flexible usage models continues to grow, particularly among start-ups, young entrepreneurs, freelancers and creative professionals. To evaluate the project's economic potential, we have structured the market size according to the Total Available Market (TAM), Serviceable Available Market (SAM) and Serviceable Obtainable Market (SOM) framework.
 
@@ -6,7 +6,7 @@ The market potential for the short-term rental of commercial spaces in Germany i
 
 ---
 
-## 3.1 Serviceable Obtainable Market (SOM)
+## 1.1 Serviceable Obtainable Market (SOM)
 
 The Serviceable Obtainable Market represents the realistically addressable market in the initial phase and focuses on Halle (Saale) as the pilot city. Halle was deliberately chosen due to the fact that short-term usage of vacant commercial properties already exists in practice, indicating market acceptance and demand. However, current solutions are often fragmented, slow, and administratively complex.
 
@@ -14,7 +14,7 @@ The platform aims to improve this existing situation by offering a centralized, 
 
 ---
 
-## 3.2 Serviceable Available Market (SAM)
+## 1.2 Serviceable Available Market (SAM)
 
 The Serviceable Available Market (SAM) focuses on the initial expansion phase following the pilot project. After four to six months, the platform is set to expand to Frankfurt am Main and Düsseldorf, two cities particularly well-suited to the business model. Both cities have above-average vacancy rates compared to other major German cities, indicating a large supply of available commercial spaces. Frankfurt and Düsseldorf are also well-established economic hubs and start-up locations, offering a high concentration of young companies, entrepreneurs and innovative business models that require flexible, temporary spaces.
 
@@ -22,13 +22,13 @@ Frankfurt and Düsseldorf combined account for around 19 million square metres o
 
 ---
 
-## 3.3 Total Available Market (TAM)
+## 1.3 Total Available Market (TAM)
 
 The total available market (TAM) represents the overall potential market for vacant commercial spaces in Germany. Nationwide, there are around 420 million square metres of commercial space. With an average vacancy rate of around 5.6 per cent, this equates to approximately 23.5 million square metres of vacant space. Assuming an average commercial unit size of 100 square metres, this equates to around 235,000 potentially usable spaces nationwide. This emphasises the importance of vacancy and the significant nationwide potential for short-term utilisation concepts.
 
 ---
 
-## 3.4 Revenue Calculation Based on Commercial Space Size
+## 1.4 Revenue Calculation Based on Commercial Space Size
 
 The revenue model of Spacefindr is based on transaction-based commissions from the short-term rental of commercial spaces. The calculation follows a standardized approach in order to ensure transparency and comparability across cities.
 
@@ -36,7 +36,7 @@ As a baseline, the average size of a commercial space in Germany is assumed to b
 
 ---
 
-### 3.4.1 Pilot Market: Halle (Saale)
+### 1.4.1 Pilot Market: Halle (Saale)
 
 Halle (Saale) comprises approximately 1 million square meters of commercial space, with a vacancy rate of 6.5 percent. This results in around 65,000 square meters of vacant space available for short-term use.
 
@@ -52,7 +52,7 @@ This corresponds to an annual revenue potential of approximately 1.52 million eu
 
 ---
 
-### 3.4.2 Expansion Markets: Frankfurt am Main and Düsseldorf
+### 1.4.2 Expansion Markets: Frankfurt am Main and Düsseldorf
 
 After four to six months, the platform is planned to expand to Frankfurt and Düsseldorf. Combined, both cities account for approximately 19 million square meters of commercial space. With an average vacancy rate of 23.5 percent, this results in roughly 4.47 million square meters of vacant space.
 
@@ -74,7 +74,7 @@ This highlights the substantial scalability of the platform once it expands beyo
 
 ---
 
-### 3.4.3 Overall Market Potential in Germany
+### 1.4.3 Overall Market Potential in Germany
 
 On a national level, Germany offers approximately 23.5 million square meters of vacant commercial space. With an average rental price of around 20 €/m², the total monthly rental volume amounts to:
 
@@ -90,7 +90,7 @@ This demonstrates that even a small market penetration rate would already transl
 
 ---
 
-### 3.4.4 Adjusted Revenue Calculation (9/12 Owner Participation)
+### 1.4.4 Adjusted Revenue Calculation (9/12 Owner Participation)
 
 Based on validation feedback, it is assumed that 9 out of 12 property owners are willing to list their vacant spaces on the platform. This corresponds to an owner participation rate of 75 %, which is applied to all revenue calculations to reflect a realistic market scenario.
 
