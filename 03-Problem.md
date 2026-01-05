@@ -22,7 +22,7 @@ In particular, the **absence of short-term usage options** represents a central 
 
 As a result, many spaces remain unused despite clear demand for interim solutions. This creates a **paradoxical situation** in which available space exists but is not accessible to those who could actively use it.
 
-<img width="949" height="531" alt="image" src="https://github.com/user-attachments/assets/f4fc7047-487e-40f2-927d-ac1fb4b6254f" />
+<img width="949" height="531" alt="image" src="https://github.com/user-attachments/assets/5581c189-a696-4828-aeda-72888e52d0ef" />
 
 ---
 
