@@ -1,4 +1,4 @@
-# 2. Status-Quo Analysis
+## 1. Status-Quo Analysis
 
 To assess the relevance of the identified problem for commercial property owners, we conducted **12 qualitative telephone interviews** in **three different cities**.
 
@@ -8,7 +8,7 @@ Out of the 12 interviewed owners, **nine confirmed** that commercial vacancy rep
 
 ---
 
-## Key Findings
+## 2. Key Findings
 
 The majority of respondents emphasized that the platform should primarily enable them to **find tenants quickly and easily**, which was identified as the most important criterion.
 
@@ -24,7 +24,7 @@ Furthermore, several participants pointed out that it is important for the platf
 
 ---
 
-## Conclusion
+## 3. Conclusion
 
 The insights gained from the interviews were highly valuable for the project. They helped us to better understand user expectations and provided important guidance for both the **functional development** and the **design** of the platform.
 
