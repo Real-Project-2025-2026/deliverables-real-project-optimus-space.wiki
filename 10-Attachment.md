@@ -79,9 +79,9 @@
 
 ---
 
-## Halle und Umgebung
+## 5. Halle und Umgebung
 
-### 4.4. Herr Baran Issa  
+### 5.1. Herr Baran Issa  
 **Gewerbefläche:** Hans-Sachs-Str. 6–10, Westliche Neustadt, 06126 Halle
 
 1. **Leerstand:**  
@@ -99,7 +99,7 @@
 
 ---
 
-### 4.5. Herr Igal Scheinker  
+### 5.2. Herr Igal Scheinker  
 **Gewerbefläche:** Am Güterbahnhof 13, Gebiet der DR, 06112 Halle (Saale)
 
 1. **Leerstand:**  
@@ -118,7 +118,7 @@
 
 ---
 
-### 4.6. Herr Vincent Wilke  
+### 5.3. Herr Vincent Wilke  
 **Gewerbefläche:** Marktplatz 3, 06184 Kabelsketal, Saalekreis
 
 1. **Leerstand:**  
@@ -135,7 +135,7 @@
 
 ---
 
-### 4.7. Frau Jean Schulz  
+### 5.4. Frau Jean Schulz  
 **Gewerbefläche:** Weststraße 31, Gewerbegebiet Neustadt, 06126 Halle (Saale)
 
 1. **Leerstand:**  
@@ -152,7 +152,7 @@
 
 ---
 
-### 4.8. Herr Nico Tandel  
+### 5.5. Herr Nico Tandel  
 **Gewerbefläche:** Delitzscher Straße 266, Reideburg, 06116 Halle (Saale)
 
 1. **Leerstand:**  
@@ -169,9 +169,9 @@
 
 ---
 
-## 5. Stuttgart und Umgebung
+## 6. Stuttgart und Umgebung
 
-### 5.9. Herr Wolfgang Burr  
+### 6.1. Herr Wolfgang Burr  
 **Gewerbefläche:** Innenstadt, 73728 Esslingen am Neckar
 
 1. **Leerstand:**  
@@ -189,7 +189,7 @@
 
 ---
 
-### 5.10. Frau Patrycja Schöttler-Potocka  
+### 6.2. Frau Patrycja Schöttler-Potocka  
 **Gewerbefläche:** 71093 Weil im Schönbuch, Landkreis Böblingen
 
 1. **Leerstand:**  
@@ -207,7 +207,7 @@
 
 ---
 
-### 5.11. Herr Pascal Zartmann  
+### 6.3. Herr Pascal Zartmann  
 **Gewerbefläche:** Werner Str. 91, Siegelberg, 70469 Stuttgart
 
 1. **Leerstand:**  
@@ -224,7 +224,7 @@
 
 ---
 
-### 5.12. Herr Jens Ludwig  
+### 6.4. Herr Jens Ludwig  
 **Gewerbefläche:** Wangen, 70327 Stuttgart
 
 1. **Leerstand:**  
