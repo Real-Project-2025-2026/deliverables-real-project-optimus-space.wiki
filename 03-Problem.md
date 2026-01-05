@@ -22,6 +22,8 @@ In particular, the **absence of short-term usage options** represents a central 
 
 As a result, many spaces remain unused despite clear demand for interim solutions. This creates a **paradoxical situation** in which available space exists but is not accessible to those who could actively use it.
 
+<img width="949" height="531" alt="image" src="https://github.com/user-attachments/assets/f4fc7047-487e-40f2-927d-ac1fb4b6254f" />
+
 ---
 
 ## Core Problem Statement
@@ -29,5 +31,3 @@ As a result, many spaces remain unused despite clear demand for interim solution
 > There is no efficient, flexible, and transparent system that enables the short-term rental and temporary use of vacant commercial spaces in urban areas.
 
 This gap prevents the activation of empty spaces, limits entrepreneurial and creative initiatives, and contributes to the ongoing decline of vibrant city centers.
-
-<img width="949" height="531" alt="image" src="https://github.com/user-attachments/assets/f4fc7047-487e-40f2-927d-ac1fb4b6254f" />
