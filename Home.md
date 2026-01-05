@@ -3,7 +3,7 @@
 Welcome to the **SpaceFindr project wiki**.
 
 We are **OptimusSpace**, a multidisciplinary student team from **Munich University of Applied Sciences**, working together within the module  
-**“Entrepreneurship – Real Project Digitalization”**.
+**“Entrepreneurship – Real Project Digitalization”** during the winter semester 2025/2026.
 
 ## Who we are
 
