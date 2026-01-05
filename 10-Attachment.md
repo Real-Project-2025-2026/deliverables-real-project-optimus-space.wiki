@@ -1,8 +1,8 @@
-## Befragung Gewerbeflächen-Eigentümer
+## 1. Befragung Gewerbeflächen-Eigentümer
 
 ---
 
-## Unsere Fragen
+## 2. Unsere Fragen
 
 1. **Wie häufig kommt es bei Ihren Gewerbeflächen zu Leerständen?**  
    (Offene Antwort)
@@ -21,13 +21,13 @@
 
 ---
 
-## Antworten der befragten Personen
+## 3. Antworten der befragten Personen
 
 ---
 
-## München und Umgebung
+## 4. München und Umgebung
 
-### 1. Herr Julian Breitenwieser  
+### 4.1. Herr Julian Breitenwieser  
 **Gewerbefläche:** Königsplatz, 80333 München
 
 1. **Leerstand:**  
@@ -44,7 +44,7 @@
 
 ---
 
-### 2. Herr Paul Herrmann  
+### 4.2. Herr Paul Herrmann  
 **Standort:** 85238 Petershausen, Landkreis Dachau
 
 1. **Leerstand:**  
@@ -61,7 +61,7 @@
 
 ---
 
-### 3. Herr Patrick Vogl  
+### 4.3. Herr Patrick Vogl  
 **Gewerbefläche:** Parsdorfer Weg 6, 85551 Kirchheim bei München
 
 1. **Leerstand:**  
@@ -81,7 +81,7 @@
 
 ## Halle und Umgebung
 
-### 4. Herr Baran Issa  
+### 4.4. Herr Baran Issa  
 **Gewerbefläche:** Hans-Sachs-Str. 6–10, Westliche Neustadt, 06126 Halle
 
 1. **Leerstand:**  
@@ -99,7 +99,7 @@
 
 ---
 
-### 5. Herr Igal Scheinker  
+### 4.5. Herr Igal Scheinker  
 **Gewerbefläche:** Am Güterbahnhof 13, Gebiet der DR, 06112 Halle (Saale)
 
 1. **Leerstand:**  
@@ -118,7 +118,7 @@
 
 ---
 
-### 6. Herr Vincent Wilke  
+### 4.6. Herr Vincent Wilke  
 **Gewerbefläche:** Marktplatz 3, 06184 Kabelsketal, Saalekreis
 
 1. **Leerstand:**  
@@ -135,7 +135,7 @@
 
 ---
 
-### 7. Frau Jean Schulz  
+### 4.7. Frau Jean Schulz  
 **Gewerbefläche:** Weststraße 31, Gewerbegebiet Neustadt, 06126 Halle (Saale)
 
 1. **Leerstand:**  
@@ -152,7 +152,7 @@
 
 ---
 
-### 8. Herr Nico Tandel  
+### 4.8. Herr Nico Tandel  
 **Gewerbefläche:** Delitzscher Straße 266, Reideburg, 06116 Halle (Saale)
 
 1. **Leerstand:**  
@@ -169,9 +169,9 @@
 
 ---
 
-## Stuttgart und Umgebung
+## 5. Stuttgart und Umgebung
 
-### 9. Herr Wolfgang Burr  
+### 5.9. Herr Wolfgang Burr  
 **Gewerbefläche:** Innenstadt, 73728 Esslingen am Neckar
 
 1. **Leerstand:**  
@@ -189,7 +189,7 @@
 
 ---
 
-### 10. Frau Patrycja Schöttler-Potocka  
+### 5.10. Frau Patrycja Schöttler-Potocka  
 **Gewerbefläche:** 71093 Weil im Schönbuch, Landkreis Böblingen
 
 1. **Leerstand:**  
@@ -207,7 +207,7 @@
 
 ---
 
-### 11. Herr Pascal Zartmann  
+### 5.11. Herr Pascal Zartmann  
 **Gewerbefläche:** Werner Str. 91, Siegelberg, 70469 Stuttgart
 
 1. **Leerstand:**  
@@ -224,7 +224,7 @@
 
 ---
 
-### 12. Herr Jens Ludwig  
+### 5.12. Herr Jens Ludwig  
 **Gewerbefläche:** Wangen, 70327 Stuttgart
 
 1. **Leerstand:**  
