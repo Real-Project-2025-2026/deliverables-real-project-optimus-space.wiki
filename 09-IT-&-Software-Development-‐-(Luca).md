@@ -39,7 +39,7 @@ To avoid redundancy, the **complete technical documentation**, including:
 
 is documented in detail in the **README of the GitHub repository**.
 
-👉 **[Open the Repository README](https://github.com/luca4protection/rentaroom-daily#readme)**
+👉 **[Open the Repository README](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/blob/main/README.md)**
 
 ---
 
