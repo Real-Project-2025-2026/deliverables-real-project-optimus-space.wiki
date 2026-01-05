@@ -1,4 +1,4 @@
-# 1. Defining the Problem
+## 1. Defining the Problem
 
 Urban city centers are increasingly characterized by **vacant and underutilized commercial spaces**. Former retail units, offices, and storefronts often remain empty for long periods, resulting in visually unattractive streetscapes and a declining urban atmosphere.
 
@@ -26,7 +26,7 @@ As a result, many spaces remain unused despite clear demand for interim solution
 
 ---
 
-## Core Problem Statement
+## 2. Core Problem Statement
 
 > There is no efficient, flexible, and transparent system that enables the short-term rental and temporary use of vacant commercial spaces in urban areas.
 
