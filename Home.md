@@ -47,7 +47,7 @@ For technical details such as:
 
 please refer to the **README of the GitHub repository**:
 
-👉 **[Go to the repository README](../README.md)**
+👉 **[Go to the repository README](https://github.com/Real-Project-2025-2026/deliverables-real-project-optimus-space/blob/main/README.md)**
 
 ## Wiki overview
 
